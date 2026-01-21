@@ -1,0 +1,18 @@
+# Vulnerable Python dependencies for testing pip-audit and Safety
+
+# Vulnerable versions with known CVEs
+Django==2.2.0  # CVE-2019-12781, CVE-2019-14232, CVE-2019-14233, CVE-2019-14234, CVE-2019-14235
+Flask==0.12.0  # CVE-2018-1000656
+requests==2.6.0  # CVE-2018-18074
+Jinja2==2.10.0  # CVE-2019-10906
+PyYAML==3.13  # CVE-2017-18342
+Pillow==5.0.0  # CVE-2019-16865
+cryptography==2.3  # CVE-2020-25659
+SQLAlchemy==1.2.0  # CVE-2019-7164
+paramiko==2.4.0  # CVE-2018-1000805
+urllib3==1.24.0  # CVE-2019-11324
+pycrypto==2.6.1  # Known vulnerabilities, deprecated
+lxml==4.2.0  # CVE-2018-19787
+defusedxml==0.5.0  # Older version
+bleach==3.0.0  # CVE-2020-6802
+notebook==5.7.0  # CVE-2019-10856

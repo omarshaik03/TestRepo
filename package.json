@@ -1,0 +1,23 @@
+{
+  "name": "vulnerable-test-app",
+  "version": "1.0.0",
+  "description": "Test app with vulnerable dependencies",
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.11",
+    "moment": "2.19.3",
+    "axios": "0.18.0",
+    "jquery": "3.3.1",
+    "bootstrap": "4.1.0",
+    "underscore": "1.8.3",
+    "handlebars": "4.0.11",
+    "marked": "0.3.9",
+    "debug": "2.6.8",
+    "minimist": "1.2.0",
+    "morgan": "1.9.0",
+    "validator": "10.8.0",
+    "ws": "6.1.0",
+    "nodemailer": "4.6.0",
+    "jsonwebtoken": "8.3.0"
+  }
+}
